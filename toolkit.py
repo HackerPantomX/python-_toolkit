@@ -15,6 +15,7 @@ def checker():
     root_checker = os.getuid()
     if root_checker != 0:
         print(Fore.RED + "[#] " + Fore.WHITE + "Please run as sudo")
+        sys.exit(2)
         return
 checker()
 def packet_analyzer():
